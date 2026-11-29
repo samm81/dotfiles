@@ -16,13 +16,17 @@ main() {
   log 'starting'
   log "check \$KOPIA_LOG_DIR=\"${KOPIA_LOG_DIR:?missing KOPIA_LOG_DIR}\" for logs"
 
-  if on-mobile-data; then
+  if command -v on-mobile-data >/dev/null 2>&1 && on-mobile-data; then
     log "on mobile data, skipping..."
     exit 1
   fi
 
-  which kopia-dev
-  if kopia-dev snapshot create "${HOME}"; then
+  if ! command -v kopia >/dev/null 2>&1; then
+    log 'failed: kopia not found in PATH'
+    exit 1
+  fi
+
+  if kopia snapshot create "${HOME}"; then
     log 'success'
   else
     log 'failed'

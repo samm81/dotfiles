@@ -1,2 +1,5 @@
 #!/bin/sh
+
+export PATH="${USER_BIN:-${HOME}/bin:${HOME}/.local/bin}:${PATH:-/usr/bin:/bin}"
+
 exec snooze -H '*' -M '/30' "$(dirname "$0")/backup.sh"
