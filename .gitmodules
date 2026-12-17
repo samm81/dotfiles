@@ -7,9 +7,6 @@
 [submodule "agents/humanizer"]
 	path = agents/vendor/humanizer
 	url = https://github.com/blader/humanizer.git
-[submodule "agents/skills"]
-	path = agents/vendor/skills
-	url = git@github.com:trailofbits/skills.git
 [submodule "agents/agent-skill"]
 	path = agents/vendor/agent-skill
 	url = git@github.com:ast-grep/agent-skill.git
@@ -37,3 +34,6 @@
 [submodule "agents/vendor/adhd"]
 	path = agents/vendor/adhd
 	url = https://github.com/UditAkhourii/adhd/
+[submodule "trailofbits-skills"]
+	path = agents/vendor/trailofbits-skills
+	url = git@github.com:trailofbits/skills.git
