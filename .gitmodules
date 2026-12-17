@@ -37,3 +37,6 @@
 [submodule "trailofbits-skills"]
 	path = agents/vendor/trailofbits-skills
 	url = git@github.com:trailofbits/skills.git
+[submodule "mattpocock-skills"]
+	path = agents/vendor/mattpocock-skills
+	url = git@github.com:mattpocock/skills.git
